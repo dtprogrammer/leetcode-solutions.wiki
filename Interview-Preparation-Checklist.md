@@ -18,7 +18,16 @@
 
 
 # Algorithms
-- [ ] Binary Search
-    - [Code: Java](https://algs4.cs.princeton.edu/code/edu/princeton/cs/algs4/BinarySearch.java.html)
-    - [Practice Problems](https://leetcode.com/tag/binary-search)
+- [ ] Searching
+    - [ ] Binary Search
+        - [Code: Java](https://algs4.cs.princeton.edu/code/edu/princeton/cs/algs4/BinarySearch.java.html)
+        - [Practice Problems](https://leetcode.com/tag/binary-search)
+- [ ] Sorting
+    - [ ] Selection sort
+    - [ ] Insertion sort
+    - [ ] Bubble sortMerge sort
+    - [ ] Quick sort
+    - [ ] Heap sort
+    - [ ] Bucket sort
+
 
