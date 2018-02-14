@@ -46,3 +46,4 @@
 # Misc
 - [ ] Complexities of all major DS and Algorithms
     - [Big-O Algorithm Complexity Cheat Sheet](http://bigocheatsheet.com/)
+- [ ] P, NP, NP Complete, NP Hard
