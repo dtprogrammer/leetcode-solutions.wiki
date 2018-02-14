@@ -30,4 +30,12 @@
     - [ ] Heap sort
     - [ ] Bucket sort
 
-
+# Language: Java
+- [ ] Generics
+- [ ] Multi-threading
+- [ ] Garbage Collection
+- [ ] JVM
+- [ ] Class vs Interfaces vs Abstract class
+- [ ] Modifiers
+- [ ] Iterable and Iterators
+- [ ] Comparator vs Comparable
