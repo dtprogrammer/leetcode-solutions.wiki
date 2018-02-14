@@ -15,7 +15,9 @@
 - [ ] Graph
     - [ ] Three Representations
     - [ ] Adjanecy Matrix and List Implementation
-
+    - [ ] Connected Components
+    - [ ] Is graph Bipritate?
+    - [ ] Does the graph has cycle
 
 
 # Algorithms
