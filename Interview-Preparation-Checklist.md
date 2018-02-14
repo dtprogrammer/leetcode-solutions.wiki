@@ -14,7 +14,8 @@
 - [ ] Map
 - [ ] Graph
     - [ ] Three Representations
-    - [ ] Implementation Adjanecy List and Matrix
+    - [ ] Adjanecy Matrix and List Implementation
+
 
 
 # Algorithms
