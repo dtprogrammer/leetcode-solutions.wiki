@@ -15,9 +15,10 @@
 - [ ] Graph
     - [ ] Three Representations
     - [ ] Adjanecy Matrix and List Implementation
-    - [ ] Connected Components
     - [ ] Is graph Bipritate?
     - [ ] Does the graph has cycle
+    - [ ] Topological Sort
+    - [ ] Connected Components in Undirected and Directed Graphs
 
 
 # Algorithms
