@@ -33,6 +33,10 @@
     - [ ] Quick sort
     - [ ] Heap sort
     - [ ] Bucket sort
+    - [ ] Shuffling
+        - [Knuth Shuffle](https://www.coursera.org/learn/algorithms-part1/lecture/12vcF/shuffling)
+    - [ ] Convex Hull
+        - https://www.coursera.org/learn/algorithms-part1/lecture/KHJ1t/convex-hull
 
 # Language: Java
 - [ ] Generics
